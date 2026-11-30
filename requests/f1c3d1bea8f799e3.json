@@ -1,0 +1,12 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "run_id": "policy-forge-20261130T190757Z-f1c3d1be-a1",
+      "status": "running"
+    }
+  ],
+  "latest_status": "running",
+  "params_hash": "sha256:f739668db4dafac43634aba877daffaf62c3d832df0004fb28450a82485d4e5a",
+  "request_id": "f1c3d1bea8f799e3"
+}
