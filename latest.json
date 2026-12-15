@@ -1,21 +1,21 @@
 {
-  "completed_at": "2026-11-30T19:08:54Z",
-  "input_manifest_hash": "sha256:8d5dc60e588c73d65f03171b6641cea01d28eb1a36dcc7154f956f41aaf49110",
+  "completed_at": "2026-12-15T01:36:30Z",
+  "input_manifest_hash": "sha256:7378b67d9e2bd765dcdfd19ea8468bc9f6ac34f415c54490da78d16a19340694",
   "result_paths": [
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/catalog.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/checks.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/conftest.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/coverage.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/exceptions.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/findings.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/inventory.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/manifest.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/relationships.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/remediation.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/remediation.patch",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/report.md",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/rule_tests.json",
-    "runs/policy-forge-20261130T190757Z-f1c3d1be-a1/summary.json"
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/catalog.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/checks.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/conftest.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/coverage.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/exceptions.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/findings.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/inventory.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/manifest.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/relationships.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/remediation.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/remediation.patch",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/report.md",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/rule_tests.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/summary.json"
   ],
-  "run_id": "policy-forge-20261130T190757Z-f1c3d1be-a1"
+  "run_id": "policy-forge-20261215T013545Z-6b30a86a-a1"
 }

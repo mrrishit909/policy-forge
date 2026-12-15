@@ -1,10 +1,12 @@
 {
   "attempt": 1,
-  "completed_at": null,
+  "completed_at": "2026-12-15T01:36:30Z",
   "created_at": "2026-12-15T01:35:45Z",
   "error_summary": null,
-  "evidence_paths": [],
-  "input_manifest_hash": null,
+  "evidence_paths": [
+    "https://github.com/mrrishit909/policy-forge/actions/runs/49439569836"
+  ],
+  "input_manifest_hash": "sha256:7378b67d9e2bd765dcdfd19ea8468bc9f6ac34f415c54490da78d16a19340694",
   "parent_run_id": null,
   "project": "policy-forge",
   "request_id": "6b30a86aa53e5e9d",
@@ -18,14 +20,29 @@
       "usd": null,
       "used": false
     },
-    "output_bytes": null,
-    "wall_seconds": null
+    "output_bytes": 311960,
+    "wall_seconds": 45.0
   },
-  "result_paths": [],
+  "result_paths": [
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/catalog.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/checks.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/conftest.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/coverage.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/exceptions.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/findings.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/inventory.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/manifest.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/relationships.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/remediation.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/remediation.patch",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/report.md",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/rule_tests.json",
+    "runs/policy-forge-20261215T013545Z-6b30a86a-a1/summary.json"
+  ],
   "run_id": "policy-forge-20261215T013545Z-6b30a86a-a1",
   "schema_version": "1.0",
   "source_commit": "fad915ec1f02bb80c93bbbc12e5aad7bd26efdda",
   "started_at": "2026-12-15T01:35:45Z",
-  "status": "running",
+  "status": "completed",
   "workflow_run_id": 49439569836
 }
