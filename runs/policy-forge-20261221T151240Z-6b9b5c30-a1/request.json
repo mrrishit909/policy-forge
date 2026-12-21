@@ -1,0 +1,16 @@
+{
+  "engine": "02c1888e0c350c11",
+  "params": {
+    "as_of": "2026-12-21",
+    "remediation": "propose",
+    "rule_packs": [
+      "storage",
+      "iam",
+      "network",
+      "audit",
+      "relationships"
+    ],
+    "snapshot": "aws-drifted-2026-10"
+  },
+  "request_id": "6b9b5c3087e33596"
+}
