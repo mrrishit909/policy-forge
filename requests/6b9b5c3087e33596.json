@@ -3,10 +3,10 @@
     {
       "attempt": 1,
       "run_id": "policy-forge-20261221T151240Z-6b9b5c30-a1",
-      "status": "running"
+      "status": "completed"
     }
   ],
-  "latest_status": "running",
+  "latest_status": "completed",
   "params_hash": "sha256:7f87ea7f51f569e35a0ea90edd580f7b6af976b80717c6681dc9acddcc9e7a4a",
   "request_id": "6b9b5c3087e33596"
 }
